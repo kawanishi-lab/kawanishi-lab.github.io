@@ -371,6 +371,7 @@ h1, h2, h3, h4, h5, h6 {
 .topic-card.border-blue   { border-left-color: var(--pastel-blue); }
 .topic-card.border-pink   { border-left-color: var(--pastel-pink); }
 .topic-card.border-mint   { border-left-color: var(--pastel-mint); }
+.topic-card.border-peach  { border-left-color: #FFD6B5; }
 
 /* Research Paper Cards (Graphical Abstract) */
 .paper-cards {
