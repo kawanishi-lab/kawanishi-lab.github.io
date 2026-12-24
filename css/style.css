@@ -485,6 +485,22 @@ a.paper-card-link .paper-card {
   transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
+.member-card.student-card {
+  padding: 1.25rem 1rem;
+}
+
+.student-grade {
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.student-name {
+  font-size: 1.15rem;
+  margin: 0;
+}
+
 .member-card:hover {
   transform: translateY(-8px);
   box-shadow: var(--card-hover-shadow);
